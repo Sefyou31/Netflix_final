@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon site</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="loader">
+        <div class="loader_content">
+            <img src="./images/logo_netflix.png" alt="">
+            <div class="spinner"></div>
+            <div class="progress-container">
+                <div class="progress"></div>
+            </div>
+            <div class="btn-cta">
+                ❤️
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="principal_navigation">
+            <img src="./images/logo_netflix.png" alt="">
+            <nav>
+                <ul>
+                    <li id="selected">
+                        Accueil
+                    </li>
+                    <li>
+                        Séries
+                    </li>
+                    <li>Films</li>
+                    <li>
+                        Jeux
+                    </li>
+                    <li>
+                        Nouveautés les plus regardées
+                    </li>
+                    <li>
+                        Ma liste
+                    </li>
+                    <li>
+                        Explorer par langue
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        <div class="seconde_navigation">
+            <button>
+                <img src="./images/search.png" class="icons" alt="">
+            </button>
+            <a href="#">Jeunesse</a>
+            <!-- Notifications Dropdown -->
+            <div class="dropdown">
+                <button class="dropdown-trigger notif-trigger">
+                    <img src="./images/bell-icon.png" class="icons" alt="">
+                    <span class="notif-badge">1</span>
+                </button>
+                <div class="dropdown-menu notif-menu">
+                    <div class="notif-item">
+                        <img src="./images/myhero.webp" alt="">
+                        <div class="notif-content">
+                            <p>Disponible maintenant</p>
+                            <span>Saison 7</span>
+                            <small>il y a 2 jours</small>
+                        </div>
+                    </div>
+                    <div class="notif-item">
+                        <img src="./images/spiderman.webp" alt="">
+                        <div class="notif-content">
+                            <p>Nouveautés</p>
+                            <span>Spider Man</span>
+                            <small>il y a 1 jours</small>
+                        </div>
+                    </div>
+                    <div class="notif-item">
+                        <img src="./images/juju.webp" alt="">
+                        <div class="notif-content">
+                            <p>Disponible maintenant</p>
+                            <span>Saison 3</span>
+                            <small>il y a 2 jours</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- <button>Image</button> -->
+            <div class="dropdown">
+                <button class="dropdown-trigger profil-trigger">
+                    <img src="./images/profil.png" alt="profil" class="profil-avatar">
+                    <span class="dropdown-arrow"></span>
+                </button>
+                <div class="dropdown-menu profil-menu">
+                    <div class="profil-list">
+                        <div class="profil-item">
+                            <img src="./images/pokemon.webp" alt="">
+                            <span>User1</span>
+                        </div>
+                        <div class="profil-item">
+                            <img src="./images/pokemon.webp" alt="">
+                            <span>User2</span>
+                        </div>
+                        <div class="profil-item">
+                            <img src="./images/pokemon.webp" alt="">
+                            <span>User3</span>
+                        </div>
+                        <div class="profil-item">
+                            <img src="./images/pokemon.webp" alt="">
+                            <span>Jeunesse</span>
+                        </div>
+                    </div>
+                    <div class="profil-actions">
+                        <div class="profil-action-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 20h9"></path>
+                                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                            </svg>
+                            Gérer les profils
+                        </div>
+                        <div class="profil-action-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                <circle cx="15.5" cy="8.5" r="1.5"></circle>
+                                <path d="M9 15c-0.5 0-1.5-0.5-2-1"></path>
+                                <path d="M15 15c0.5 0 1.5-0.5 2-1"></path>
+                                <path d="M9 15c1 1.5 2.5 3 5 3s4-1.5 5-3"></path>
+                            </svg>
+                            Transférer un profil
+                        </div>
+                        <div class="profil-action-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="12" cy="7" r="4"></circle>
+                            </svg>
+                            Compte
+                        </div>
+                        <div class="profil-action-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                                <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                            </svg>
+                            Centre d'aide
+                        </div>
+                    </div>
+                    <a href="logout.html" class="profil-logout">Se déconnecter</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Container -->
+        <div class="container">
+            <img src="./images/pokemon.webp" alt="">
+            <p>
+                吾輩は猫である。名前はまだ無い。どこで生れたかとんと見当がつかぬ。何でも薄暗いじめじめした所でニャーニャー泣いていた事だけは記憶している。吾輩はここで始めて人間というものを見た。しかもあとで聞くとそれは書生という人間中で一番獰悪な種族であったそうだ。
+            </p>
+            <div class="play_more">
+                <button id="play" onmouseover="document.getElementById('myaudio').play()" type="button">
+                    <img src="./images/play_icon.webp" alt="">
+                    Lecture
+                </button>
+                <button id="more_info" onmouseover="document.getElementById('myaudio').play()" type="button">
+                    <img src="./images/more_info.png" alt="">
+                    Plus d'infos
+                </button>
+            </div>
+        </div>
+
+        <!-- Sliders -->
+        <div class="sliders-container">
+            <div class="slider-row">
+                <h2>Ma Liste</h2>
+                <div class="slider-cards">
+                    <div class="slider-card">
+                        <img src="./images/pokemon.webp" alt="">
+                        <video src="./videos/test.mp4" muted loop></video>
+                        <div class="badge-bottom">
+                            <span class="badge-red">Nouvelles saisons</span>
+                        </div>
+                    </div>
+                    <div class="slider-card">
+                        <img src="./images/pokemon.webp" alt="">
+                        <video src="./videos/test.mp4" muted loop></video>
+                        <div class="badge-bottom">
+                            <span class="badge-red">Ajout récent</span>
+                        </div>
+                    </div>
+                    <div class="slider-card">
+                        <img src="./images/pokemon.webp" alt="">
+                        <video src="./videos/test.mp4" muted loop></video>
+                    </div>
+                    <div class="slider-card">
+                        <img src="./images/pokemon.webp" alt="">
+                        <video src="./videos/test.mp4" muted loop></video>
+                        <div class="badge-bottom">
+                            <span class="badge-red">Nouvelle saison</span>
+                        </div>
+                    </div>
+                    <div class="slider-card">
+                        <img src="./images/pokemon.webp" alt="">
+                        <video src="./videos/test.mp4" muted loop></video>
+                    </div>
+                    <div class="slider-card">
+                        <img src="./images/pokemon.webp" alt="">
+                        <video src="./videos/test.mp4" muted loop></video>
+                        <div class="badge-bottom">
+                            <span class="badge-red">Nouvelle saison</span>
+                            <span class="badge-white">bientôt dispo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slider-row">
+                <h2>Reprendre avec le profil de Squatter</h2>
+                <div class="slider-cards">
+                    <div class="slider-card">
+                        <img src="./images/pokemon.webp" alt="">
+                        <div class="badge-top-10">
+                            <small>TOP</small>
+                            <span>10</span>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 30%;"></div>
+                        </div>
+                        <div class="badge-bottom">
+                            <span class="badge-red">Nouvelle saison</span>
+                        </div>
+                    </div>
+                    <div class="slider-card">
+                        <img src="./images/pokemon.webp" alt="">
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 50%;"></div>
+                        </div>
+                        <div class="badge-bottom">
+                            <span class="badge-red">Nouvelle saison</span>
+                        </div>
+                    </div>
+                    <div class="slider-card">
+                        <img src="./images/pokemon.webp" alt="">
+                        <div class="badge-top-10">
+                            <small>TOP</small>
+                            <span>10</span>
+                        </div>
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 40%;"></div>
+                        </div>
+                        <div class="badge-bottom">
+                            <span class="badge-red">Nouvelle saison</span>
+                        </div>
+                    </div>
+                    <div class="slider-card">
+                        <img src="./images/pokemon.webp" alt="">
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 60%;"></div>
+                        </div>
+                    </div>
+                    <div class="slider-card">
+                        <img src="./images/pokemon.webp" alt="">
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 80%;"></div>
+                        </div>
+                    </div>
+                    <div class="slider-card">
+                        <img src="./images/pokemon.webp" alt="">
+                        <div class="progress-bar-container">
+                            <div class="progress-bar" style="width: 15%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Classification -->
+        <div class="left_element">
+            <button id="btn_control">
+                <img id="icon_sound" class="repeat" src="./images/sound_off.png" alt="">
+            </button>
+            <span class="classification">
+                +8
+            </span>
+        </div>
+
+
+    </main>
+    <audio id="mon_audio" src="./sound/sound.mp3"></audio>
+    <video id="bg_video" src="./videos/gojo.mp4" autoplay loop fullscreen controls></video>
+    <audio id="myaudio" src="./sound/fahhhhhhhhhhhhhh.mp3"></audio>
+
+    <script>
+        const audio = document.getElementById('mon_audio');
+        const btn = document.getElementById('btn_control');
+        const icone = document.getElementById('icon_sound');
+
+        // Chemins des images
+        const imagePlay = "./images/sound_on.png";
+        const imagePause = "./images/sound_off.png";
+
+        btn.addEventListener('click', () => {
+            if (audio.paused) {
+                audio.play();
+                icone.src = imagePlay;
+                icone.alt = "Couper le son"
+            } else {
+                audio.pause();
+                icone.src = imagePause;
+                icone.alt = "Activer le son"
+            }
+        })
+
+        const loader = document.getElementById('loader');
+        if (loader) {
+            loader.addEventListener('animationend', () => {
+                loader.style.display = 'none';
+            })
+        }
+
+
+    </script>
+
+
+</body>
+
+
+</html>

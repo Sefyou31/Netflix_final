@@ -1,0 +1,23 @@
+body {
+    background-color: black;
+    color : white;
+}
+
+a {
+    color: white;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.test {
+    padding: 25px;
+    border: 1px solid #ffffff;
+}
+
+
+
